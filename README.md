@@ -1,6 +1,6 @@
 # FedRMVL Demo
 
-A PyTorch demo for federated robust multi-view learning with Dempster-Shafer evidence fusion.
+A PyTorch demo for Reliable Federated Multi-View Learning for Heterogeneous Information Fusion in Mobile Edge Computing.
 
 This project trains one client model per view, combines per-view evidence on the server side, and evaluates multi-view classification performance under noisy-view settings.
 
@@ -51,7 +51,7 @@ Run training:
 python fed_train.py
 ```
 
-By default, the script uses `reuters_1200` and injects Gaussian noise into view 1 for training.
+By default, the script uses `reuters_1200` training.
 
 ## Main Hyperparameters
 
@@ -122,4 +122,13 @@ During/after training:
 
 ## Citation
 
-If you use this code in your research, please cite your related FedRMVL paper/project accordingly.
+If you use this code in your research, please cite @ARTICLE{11278776,
+  author={Li, Daoyuan and Yang, Zuyuan and Kang, Jiawen and Xiong, Zehui and Niyato, Dusit and Xie, Shengli},
+  journal={IEEE Transactions on Mobile Computing}, 
+  title={Reliable Federated Multi-View Learning for Heterogeneous Information Fusion in Mobile Edge Computing}, 
+  year={2026},
+  volume={25},
+  number={5},
+  pages={7062-7076},
+  keywords={Uncertainty;Reliability;Computational modeling;Data models;Performance evaluation;Servers;Federated learning;Robustness;Multi-access edge computing;Bayes methods;Federated learning;multi-view data fusion;trusted learning;mobile computing},
+  doi={10.1109/TMC.2025.3640705}}.
