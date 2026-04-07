@@ -89,9 +89,6 @@ Predefined blocks are included for:
 
 - `handwritten_6views`
 - `Caltech101-20`
-- `Scene-15`
-- `Cifar10_all`
-- `Caltech101-all`
 - `CiteSeer`
 - `NUSWIDEOBJ`
 - `reuters_1200`
